@@ -50,10 +50,10 @@ EXEC	dbo.sc_SetGlobalParam @RepoFlag, '300'		,@Flag	,0	,0	,'Значение показателя 
 EXEC	dbo.sc_SetGlobalParam @RepoFlag, '300_K025'	,@Flag	,0	,0	,'Значение сегмента A1C003_K025'		,';14282829;;'	,'ЕГПРОУ ПЦ'				,	0
 EXEC	dbo.sc_SetGlobalParam @RepoFlag, '310'		,@Flag	,0	,0	,'Значение показателя A1C004'			,';;;;'		,'власний та стор. резидент'		,	0
 EXEC	dbo.sc_SetGlobalParam @RepoFlag, '320'		,@Flag	,0	,0	,'Значение показателя A1C005'			,'2;2;2;2;'		,'власний ПЦ'				,	0
-EXEC	dbo.sc_SetGlobalParam @RepoFlag, 'A1C005_UU'	,@Flag	,0	,0	,'Значение сегмента A1C005_UU'			,'65;65;66;66;66;66;74;74;74;'				,'код платежной системы'			,	0
-EXEC	dbo.sc_SetGlobalParam @RepoFlag, '310'		,@Flag	,0	,0	,'Значение показателя A1C004'			,';;;;'		,'власний та стор. резидент'		,	0
-EXEC	dbo.sc_SetGlobalParam @RepoFlag, '320'		,@Flag	,0	,0	,'Значение показателя A1C005'			,'2;2;2;2;'		,'власний ПЦ'				,	0
-EXEC	dbo.sc_SetGlobalParam @RepoFlag, 'A1C005_UU'	,@Flag	,0	,0	,'Значение сегмента A1C005_UU'			,'65;65;66;66;66;66;74;74;74;'				,'код платежной системы'			,	0
+--EXEC	dbo.sc_SetGlobalParam @RepoFlag, 'A1C005_UU'	,@Flag	,0	,0	,'Значение сегмента A1C005_UU'			,'65;65;66;66;66;66;74;74;74;'				,'код платежной системы'			,	0
+--EXEC	dbo.sc_SetGlobalParam @RepoFlag, '310'		,@Flag	,0	,0	,'Значение показателя A1C004'			,';;;;'		,'власний та стор. резидент'		,	0
+--EXEC	dbo.sc_SetGlobalParam @RepoFlag, '320'		,@Flag	,0	,0	,'Значение показателя A1C005'			,'2;2;2;2;'		,'власний ПЦ'				,	0
+--EXEC	dbo.sc_SetGlobalParam @RepoFlag, 'A1C005_UU'	,@Flag	,0	,0	,'Значение сегмента A1C005_UU'			,'65;65;66;66;66;66;74;74;74;'				,'код платежной системы'			,	0
 
 --EXEC	dbo.sc_SetGlobalParam @RepoFlag, 'A1C005_Z272'	,@Flag	,0	,0	,'Значение показателя A1C005_Z272'		,'1;3;1;3;4;F;1;3;F;'					,'код вида оборудования'			,	0
 GO
