@@ -6,8 +6,8 @@
 IF	OBJECT_ID('dbo.sc_SetVersion')	IS NOT NULL
 	EXEC	dbo.sc_SetVersion
 		@TaskCode	= 'rp_RepoXML_Proc_1C'
-        ,	@Build		= 25
-        ,	@Version	= '1.025 from 08.04.2024'
+        ,	@Build		= 26
+        ,	@Version	= '1.026 from 08.04.2024'
         ,	@TaskName	= 'Репозитарный файл 1C'
 GO
 
